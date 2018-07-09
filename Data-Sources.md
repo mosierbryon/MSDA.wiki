@@ -1,4 +1,4 @@
-Unemployment rate - Women - 1948 present
+Unemployment rate - Women - 1948 present /n
 https://fred.stlouisfed.org/series/LNS14000002
 Will be added to Unemployment.csv
 
