@@ -6,4 +6,6 @@ Seasonally adjusted = TRUE
 Local Area Unemployment Statistics
 County Data: Labor force data by county, 1990-2017 annual averages
 https://www.bls.gov/lau/home.htm
-will create new file and upload
+file: laucnty_1990_2017_180709.csv
+Seasonally adjusted = ?
+
