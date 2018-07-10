@@ -4,9 +4,8 @@ Will be added to Unemployment.csv
 Seasonally adjusted = TRUE
 
 Local Area Unemployment Statistics
-https://www.bls.gov/lau/home.htm
-will continue to compile and add files for the other data sets on this webpage
 County Data: Labor force data by county, 1990-2017 annual averages
+https://www.bls.gov/lau/home.htm
 file: lau_cnty_1990_2017_180709.csv
 Seasonally adjusted = ?
 
@@ -16,3 +15,14 @@ https://www.bls.gov/lau/rdscnp16.htm
 file: lau_st_1976_2018_180709.csv
 Seasonally adjusted = TRUE
 
+Local Area Unemployment Statistics
+METROPOLITAN AREA DATA: Unemployment rates for metropolitan areas
+https://www.bls.gov/lau/home.htm
+file: tbd
+Seasonally adjusted = ?
+
+Local Area Unemployment Statistics
+METROPOLITAN AREA DATA: Unemployment rates for large metropolitan areas
+https://www.bls.gov/lau/home.htm
+file: tbd
+Seasonally adjusted = ?
