@@ -18,7 +18,7 @@ Seasonally adjusted = TRUE
 Local Area Unemployment Statistics
 METROPOLITAN AREA DATA: Unemployment rates for metropolitan areas
 https://www.bls.gov/lau/home.htm
-file: tbd
+file: lau_metro_2013_2017_180709
 Seasonally adjusted = ?
 
 Local Area Unemployment Statistics
