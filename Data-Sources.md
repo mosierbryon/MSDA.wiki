@@ -34,3 +34,7 @@ based on 2010 Census population
 https://www.bls.gov/lau/home.htm
 file: lau_city_2013_2017_180709
 Seasonally adjusted = ?
+
+Real GDP Growth Rate Quarterly
+https://fred.stlouisfed.org/series/A191RL1Q225SBEA
+file: real_gdp_growth_rate_quarterly
