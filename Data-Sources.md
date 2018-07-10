@@ -16,13 +16,14 @@ file: lau_st_1976_2018_180709.csv
 Seasonally adjusted = TRUE
 
 Local Area Unemployment Statistics
-METROPOLITAN AREA DATA: Unemployment rates for metropolitan areas
+METROPOLITAN AREA DATA: Unemployment rates for metropolitan areas, annual averages
 https://www.bls.gov/lau/home.htm
 file: lau_metro_2013_2017_180709
 Seasonally adjusted = ?
 
 Local Area Unemployment Statistics
-METROPOLITAN AREA DATA: Unemployment rates for large metropolitan areas
+METROPOLITAN AREA DATA: Unemployment rates for large metropolitan areas, annual averages 
+2010 Census population of 1 million or more
 https://www.bls.gov/lau/home.htm
-file: tbd
+file: lau_metro_lg_2013_2017_180709
 Seasonally adjusted = ?
