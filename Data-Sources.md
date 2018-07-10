@@ -7,12 +7,12 @@ Local Area Unemployment Statistics
 https://www.bls.gov/lau/home.htm
 will continue to compile and add files for the other data sets on this webpage
 County Data: Labor force data by county, 1990-2017 annual averages
-file: laucnty_1990_2017_180709.csv
+file: lau_cnty_1990_2017_180709.csv
 Seasonally adjusted = ?
 
 Local Area Unemployment Statistics
 Civilian Noninstitutional Population and Associated Rate and Ratio Measures for Model-Based Areas, Statewide Data
 https://www.bls.gov/lau/rdscnp16.htm
-file: st_1976_2018_180709.csv
+file: lau_st_1976_2018_180709.csv
 Seasonally adjusted = TRUE
 
