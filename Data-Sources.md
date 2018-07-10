@@ -27,3 +27,10 @@ METROPOLITAN AREA DATA: Unemployment rates for large metropolitan areas, annual 
 https://www.bls.gov/lau/home.htm
 file: lau_metro_lg_2013_2017_180709
 Seasonally adjusted = ?
+
+Local Area Unemployment Statistics
+CITY DATA: Unemployment rates for the 50 largest cities, annual averages 
+based on 2010 Census population 
+https://www.bls.gov/lau/home.htm
+file: tbd
+Seasonally adjusted = ?
