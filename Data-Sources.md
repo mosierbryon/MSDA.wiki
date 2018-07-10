@@ -32,5 +32,5 @@ Local Area Unemployment Statistics
 CITY DATA: Unemployment rates for the 50 largest cities, annual averages 
 based on 2010 Census population 
 https://www.bls.gov/lau/home.htm
-file: tbd
+file: lau_city_2013_2017_180709
 Seasonally adjusted = ?
