@@ -38,3 +38,8 @@ Seasonally adjusted = ?
 Real GDP Growth Rate Quarterly
 https://fred.stlouisfed.org/series/A191RL1Q225SBEA
 file: real_gdp_growth_rate_quarterly
+
+Average length of unemployment
+https://fred.stlouisfed.org/series/UEMPMEAN
+file: mean_umemployment_length
+Seasonally adjected = True
