@@ -42,4 +42,13 @@ file: real_gdp_growth_rate_quarterly
 Average length of unemployment
 https://fred.stlouisfed.org/series/UEMPMEAN
 file: mean_umemployment_length
-Seasonally adjected = True
+Seasonally adjusted = True
+
+FRED data
+file: fred_mo_1919_2018_180715.csv
+Seasonally adjusted = True
+CIVPART: Civilian Labor Force Participation Rate, https://fred.stlouisfed.org/series/CIVPART
+CPIAUCSL: Consumer Price Index for All Urban Consumers: All Items, https://fred.stlouisfed.org/series/CPIAUCSL
+PAYEMS: All Employees: Total Nonfarm Payrolls, https://fred.stlouisfed.org/series/PAYEMS
+INDPRO: Industrial Production Index, https://fred.stlouisfed.org/series/INDPRO
+PSAVERT: Personal Savings Rate, https://fred.stlouisfed.org/series/PSAVERT
