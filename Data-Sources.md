@@ -52,3 +52,7 @@ CPIAUCSL: Consumer Price Index for All Urban Consumers: All Items, https://fred.
 PAYEMS: All Employees: Total Nonfarm Payrolls, https://fred.stlouisfed.org/series/PAYEMS
 INDPRO: Industrial Production Index, https://fred.stlouisfed.org/series/INDPRO
 PSAVERT: Personal Savings Rate, https://fred.stlouisfed.org/series/PSAVERT
+
+US Recession Indicator data
+https://fred.stlouisfed.org/series/USREC
+file: USREC
