@@ -56,3 +56,7 @@ PSAVERT: Personal Savings Rate, https://fred.stlouisfed.org/series/PSAVERT
 US Recession Indicator data
 https://fred.stlouisfed.org/series/USREC
 file: USREC
+
+Federal Funds Rate
+https://fred.stlouisfed.org/series/FEDFUNDS
+file: fed_funds_rate
